@@ -5,7 +5,8 @@ date:   2026-05-19 15:18:56 +0200
 categories: News
 excerpt:
 ---
-<img src="/assets/img/avno-welcome-screen.png" alt="Avno Welcome img" /><!--  USE FOR TESTING -->
+<img src="{{site.baseurl | prepend: site.url}}/assets/img/avno-welcome-screen.png" /><!-- USE FOR PRODUCTION -->
+<!-- <img src="/assets/img/avno-welcome-screen.png" alt="Avno Welcome img" /><!-- USE FOR TESTING -->
 <br/><br/>
 `AVNO` is a pixel art adventure game based inspired by `DANIEL DEFOE`'s Robinson Crusoe, first published in 1719.
 The game is splitted into several chapter, depending on development timeline.<br/>
