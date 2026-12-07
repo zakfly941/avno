@@ -5,8 +5,7 @@ date:   2026-05-20 09:23:00 +0200
 categories: History
 excerpt: 
 ---
-<!--<img src="{{site.baseurl | prepend: site.url}}/assets/img/avno-chapter2-sprite.png" /> USE FOR PRODUCTION -->
-<img src="/assets/img/avno-chapter2-sprite.png" /><!--USE FOR TESTING-->
+<img src="{{site.baseurl | prepend: site.url}}/assets/img/avno-chapter2-sprite.png" /><!-- USE FOR PRODUCTION -->
 The game is an `Artistic` and personal project made with my 10 year old son. We started to create this adventure game back when I made hom discover [The Secret of Monkey Island].
 
 
