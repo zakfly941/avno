@@ -1,8 +1,8 @@
 ---
 layout: post
-title:  "AGS Studio and Javascript"
+title:  "Game Screenshots"
 date:   2026-11-20 12:06:00 +0200
-categories: Development
+categories: Misc
 excerpt:
 ---
 <img src="{{site.baseurl | prepend: site.url}}/assets/img/avno-screenshot1.png" />

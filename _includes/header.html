@@ -55,6 +55,24 @@
         {% endif %}
         {% endfor %}
       </p>
+      {{ "History" | upcase }}
+      <p>
+        {% for post in site.posts %}
+        {% if post.categories contains 'History' %}
+            <a href="{{ post.url | relative_url }}">
+              {{ post.title | escape }}</a><br/>
+        {% endif %}
+        {% endfor %}
+      </p>
+      {{ "Misc" | upcase }}
+      <p>
+        {% for post in site.posts %}
+        {% if post.categories contains 'Misc' %}
+            <a href="{{ post.url | relative_url }}">
+              {{ post.title | escape }}</a><br/>
+        {% endif %}
+        {% endfor %}
+      </p>  
       </div>
       <!-- Start Useful Links section -->
       <div class="related-snippet_links-heading">

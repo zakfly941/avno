@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Avno Chapter #1 - Overview"
+title:  "Avno Chapter #1 - Release Notes"
 date:   2026-05-19 15:18:56 +0200
 categories: News
 excerpt:
@@ -9,10 +9,21 @@ excerpt:
 <!-- <img src="/assets/img/avno-welcome-screen.png" alt="Avno Welcome img" /><!-- USE FOR TESTING -->
 <br/><br/>
 `AVNO` is a pixel art adventure game based inspired by `DANIEL DEFOE`'s Robinson Crusoe, first published in 1719.
-The game is splitted into several chapter, depending on development timeline.<br/>
+The game is divided in several chapters, with progressive releases.<br/>
 You can play the first chapter on your browser!
 
 
+<h3>Release notes:</h3>
+Current version: 0.9 (build nov., 2026).<br/>
+Languages : `ENGLISH`, `FRENCH`.<br/>
+<i style="opacity:0.5;">(Move to cursor to the topbar, on launch screen, to select languages first.)</i><br/>
+<i style="opacity:0.5;">For more info. about the game, please refer to this website.</i><br/>
+Copyright (c) zakfly941 (O. Zattoni), artist and game designer.<br/>
 
-Chapter #1, <i>Back to the Shore</i>, is online and features English and French languages.
-Latest news and development updates will be published on this site.
+[Adventure Game Studio] is an open source software.<br/>
+Copyright (c) 1999-2011 Chris Jones and 2011-2026 various contributors.<br/>
+The software is provided under [Artistic License] 2.0 (learn more...).<br/>
+
+
+[Adventure Game Studio]: https://www.adventuregamestudio.co.uk/
+[Artistic License]: https://opensource.org/license/Artistic-2.0

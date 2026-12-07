@@ -2,26 +2,26 @@
 layout: post
 title: "When it all Started"
 date:   2026-05-20 09:23:00 +0200
-categories: News
+categories: History
 excerpt: 
 ---
-<img src="{{site.baseurl | prepend: site.url}}/assets/img/walking-animation-example.png" /><!-- USE FOR PRODUCTION -->
-<!--  <img src="/assets/img/walking-animation-example.png" />USE FOR TESTING -->
-The game is an `Artistic` and personal project made with my 10 year old son. We started to create this adventure game back when my son was playing [The Secret of Monkey Island].
+<!--<img src="{{site.baseurl | prepend: site.url}}/assets/img/avno-chapter2-sprite.png" /> USE FOR PRODUCTION -->
+<img src="/assets/img/avno-chapter2-sprite.png" /><!--USE FOR TESTING-->
+The game is an `Artistic` and personal project made with my 10 year old son. We started to create this adventure game back when I made hom discover [The Secret of Monkey Island].
 
 
 
-As nostalgia grew from that period when I was myself a kid, I tried to create with some pixel art assets, coding the first lines, and eventually release the Chapter 1 of Avno. Since creating a game is long and fastidious process, I decided to split the development in chapters.
+As nostalgia grew from that period when I was myself a kid, I tried to create with some pixel art assets, coding the first lines, and eventually release the Chapter 1 of Avno. Since creating a game is long and fastidious process, I decided to divided the development in chapters.
 <br/><br/>
-<!--[TRY IT]({{site.baseurl | prepend: site.url}}{% link /game/index.html %}){:target="_blank"}--><br/><br/>
-
-
-
-
-<br/><br/>
-Open your browser and access the server with this address:
-{% highlight ruby %}
-http://localhost:8000
-{% endhighlight %}
+[TRY IT]({{site.baseurl | prepend: site.url}}{% link /game/index.html %}){:target="_blank"}&nbsp;&nbsp;--><br/><br/>
 
 [The Secret of Monkey Island]: https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island
+
+<h4>Game Setup and recommandations:</h4>
+<h5>This game is an Artistic project and is free to play online.<br/>
+Please refer to this website for more information, release notes, etc.</h5>
+Tested on the following environments:
+Ubuntu 24.4 LTS w./ Mozilla Firefox.<br/>
+Mac OS (Intel) ver 10.13 (Google Chrome 116.0.5845.187, Mozilla Firefox ESR).<br/>
+Mac OS (Silicon) ver 15.7.3 (Safari 18.6, Mozilla Firefox).<br/>
+Windows 10 & 11 (Opera, Mozilla Firefox).
