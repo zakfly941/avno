@@ -1,0 +1,12 @@
+---
+layout: post
+title:  "Christmas Time"
+date:   2026-11-20 12:06:00 +0200
+categories: Misc
+excerpt:
+---
+<img src="{{site.baseurl | prepend: site.url}}/assets/img/avno-xmas.png" />
+<!-- USE FOR PRODUCTION --><!-- <img src="/assets/img/avno-screenshot1.png" /> -->
+<br/><br/>It's a wonderful time, of course! Avno latest release is out. Some changes, also, on this website prior to game launch.
+
+Thanks everybody for their support; my son also, remembering the times when we were just the two of us, playing adventure games.
