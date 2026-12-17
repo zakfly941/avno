@@ -9,4 +9,4 @@ excerpt:
 <!-- USE FOR PRODUCTION --><!-- <img src="/assets/img/avno-screenshot1.png" /> -->
 <br/><br/>It's a wonderful time, of course! Avno latest release is out. Some changes, also, on this website prior to game launch.
 
-Thanks everybody for their support; my son also, remembering the times when we were just the two of us, playing adventure games.
+Thanks everybody for your support; and to my son, remembering the times when we were just the two of us, playing adventure games.
