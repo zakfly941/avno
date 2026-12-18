@@ -1,8 +1,8 @@
 ==========
 AVNO Chapter 1
 ==========
-Author: zakfly1941 (https://zakfly941.github.io/avno)
-Build 11/21/2026
+Author: zakfly941
+Build 12/17/2026
 Game version: 0.9
 
 This folder includes all game files to serve on your browser.
