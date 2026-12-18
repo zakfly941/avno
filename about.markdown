@@ -24,9 +24,9 @@ you must grant the recipients the same freedoms,
 which includes sharing the source code under the same license.
 {% endhighlight %}
 
-For further details and information, see [GNU/GPL Licences]
+For further details and information, see [GNU GPL Licences]
 
-[GNU/GPL Licences]: https://www.adventuregamestudio.co.uk/
+[GNU GPL Licences]: https://www.adventuregamestudio.co.uk/
 [Adventure Game Studio]: https://www.adventuregamestudio.co.uk/
 [J E K Y L L]: https://github.com/jekyll
 

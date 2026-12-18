@@ -8,7 +8,7 @@ excerpt:
 <img src="{{site.baseurl | prepend: site.url}}/assets/img/avno-welcome-screen.png" /><!-- USE FOR PRODUCTION -->
 <!-- <img src="/assets/img/avno-welcome-screen.png" alt="Avno Welcome img" /><!-- USE FOR TESTING -->
 <br/><br/>
-`AVNO` is a pixel art adventure game based inspired by `DANIEL DEFOE`'s Robinson Crusoe, first published in 1719.
+`AVNO` (or Danish Avnø) is a pixel art adventure game based inspired by `DANIEL DEFOE`'s Robinson Crusoe, first published in 1719.
 The game is divided in several chapters, with progressive releases.<br/>
 You can play the first chapter on your browser!
 
@@ -20,10 +20,9 @@ Languages : `ENGLISH`, `FRENCH`.<br/>
 <i style="opacity:0.5;">For more info. about the game, please refer to this website.</i><br/>
 Copyright (c) zakfly941 (O. Zattoni), artist and game designer.<br/>
 
-[Adventure Game Studio] is an open source software.<br/>
-Copyright (c) 1999-2011 Chris Jones and 2011-2026 various contributors.<br/>
-The software is provided under [Artistic License] 2.0 (learn more...).<br/>
-
+<span style="opacity:0.5">[Adventure Game Studio] is an open source software.</span><br/>
+<span style="opacity:0.5">Copyright (c) 1999-2011 Chris Jones and 2011-2026 various contributors.</span><br/>
+<span style="opacity:0.5">The software is provided under [Artistic License 2.0].</span> <br/>
 
 [Adventure Game Studio]: https://www.adventuregamestudio.co.uk/
-[Artistic License]: https://opensource.org/license/Artistic-2.0
+[Artistic License 2.0]: https://opensource.org/license/Artistic-2.0
