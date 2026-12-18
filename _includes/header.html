@@ -29,6 +29,27 @@
       </nav>
     {%- endif -%}
   </div>
+  <div class="promo-banner">
+    <span>Latest news:&nbsp;</span>
+    <span style="opacity:0.64">the game is now online! </span>
+    <div class="donate-sub"><span>Support the project with a cup of coffee</span>
+          <div id="donate-button-container">
+          <div id="donate-button"></div>
+          <script src="https://www.paypalobjects.com/donate/sdk/donate-sdk.js" charset="UTF-8"></script>
+          <script>
+          PayPal.Donation.Button({
+          env:'production',
+          hosted_button_id:'2V858FMJWX4A2',
+          image: {
+          src:'https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif',
+          alt:'Donate with PayPal button',
+          title:'PayPal - The safer, easier way to pay online!',
+          }
+          }).render('#donate-button');
+          </script>
+          </div>
+        </div>
+  </div>
 <!-- Start Related Links section -->
 <div class="related-snippet_wrapper">
   <div class="related-snippet">
@@ -76,28 +97,10 @@
       </div>
       <!-- Start Useful Links section -->
       <div class="related-snippet_links-heading">
-        Support the Project
+        Online Ressources
       </div>
       <div class="related-snippet_content_links">
-        <p><div class="donate-sub">
-          <div id="donate-button-container">
-          <div id="donate-button"></div>
-          <!--<script src="https://www.paypalobjects.com/donate/sdk/donate-sdk.js" charset="UTF-8"></script>
-          <script>
-          PayPal.Donation.Button({
-          env:'production',
-          hosted_button_id:'2V858FMJWX4A2',
-          image: {
-          src:'https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif',
-          alt:'Donate with PayPal button',
-          title:'PayPal - The safer, easier way to pay online!',
-          }
-          }).render('#donate-button');
-          </script>
-          </div>-->
-
-        </div><br/>
-        <span style="opacity:0.6">More ressources:</span><br/>
+        <span style="opacity:0.6">Useful links</span><br/>
         <a href="https://adventuregamestudio.github.io/ags-manual/v3/index.html" target="_blank">AGS Studio Documentation</a><br/>
         <a href="https://www.adventuregamestudio.co.uk/forums/index.php" target="_blank">AGS Studio Forum</a></p>
       </div>
