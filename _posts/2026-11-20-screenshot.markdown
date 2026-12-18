@@ -13,4 +13,11 @@ excerpt:
 
 Despite [Monkey Island]'s influence, Avno doesn't adopt traditional point and click or graphical adventures look. The development progress, with trials and errors, made it quite different from the LucasArts games used as references.
 
+<img src="{{site.baseurl | prepend: site.url}}/assets/img/game-screenshot1.png" />
+<img src="{{site.baseurl | prepend: site.url}}/assets/img/game-screenshot2.png" />
+<img src="{{site.baseurl | prepend: site.url}}/assets/img/game-screenshot3.png" />
+<img src="{{site.baseurl | prepend: site.url}}/assets/img/game-screenshot4.png" />
+<img src="{{site.baseurl | prepend: site.url}}/assets/img/game-screenshot5.png" />
+
+
 [Monkey Island]: https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island
