@@ -21,12 +21,12 @@
 title: AVNO - The Adventure Game
 email: 
 description: >- # this means to ignore newlines until "baseurl:"
-  Avno an adventure game made with Adventure Game Studio. Set in the beginning of XXth century, Avno tells the story of mysterious events: lost sailors, strange phenomenons, living deads. Avno is brought to you as an Artistic project, free of use. Play it directly on your browser. Author: https://github.com/zakfly941
+  Avno an adventure game made with Adventure Game Studio. Set in the beginning of XXth century, Avno tells the story of mysterious events: lost sailors, strange phenomenons, living deads. Avno is brought to you as an artistic project, free to play. Enjoy on your browser.
 # UNCOMMENT THESE URLs FOR PRODUCTION
 # url: 'https://zakfly941.github.io/' # your main domain
 # baseurl: 'avno' # if you're using custom domain keep this blank example: baseurl: ''
 dribbble_username: ooz
-github_username:  zakfly941
+# github_username:  zakfly941
 
 # Build settings
 theme: minima

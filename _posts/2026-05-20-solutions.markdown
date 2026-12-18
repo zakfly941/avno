@@ -5,6 +5,7 @@ date:   2026-05-19 15:18:56 +0200
 categories: Misc
 excerpt:
 ---
+<img src="{{site.baseurl | prepend: site.url}}/assets/img/avno-solutions.png" /><!-- USE FOR PRODUCTION -->
 You can't progress within the game?`The Book of Solutions` is here but be careful with the spoilers! It includes stage-by-stage explanations that you need only in case of emergency.
 
 Those are the solutions in PLAIN TEXT and only includes Stage-1 (First steps on the beach), termitary and meeting with the mummy's head.

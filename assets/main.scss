@@ -76,13 +76,14 @@ line-height: 1.78em;
 
 .related-snippet_sub {
 	width:240px;
-	margin: 2.78em 56em;
+	margin: 2.78em 57em;
 	border-radius: 11px;
 	//border:1px solid rgba(255,255,255,0.05);
 	//background-color: rgba(27,48,63,0.85);
 	//box-shadow:0 3px 16px rgba(0,8,18,0.62);
 	backface-visibility:hidden;
 	overflow: hidden;
+	opacity: 0.6;
 }
 
 .related-snippet_heading, .related-snippet_links-heading  {
